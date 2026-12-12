@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kids English Phonics
 
-<!--
-**kidsenglishphonics/kidsenglishphonics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kids English Phonics runs live phonics classes for children in Class 1 to 6, at our Nizampet X Roads centre in Hyderabad (near JNTU Metro) and live online. Children learn letter sounds, blending, spelling and reading aloud, step by step. One-to-one classes are available, and every child starts with a free trial class.
 
-Here are some ideas to get you started:
+Website and free phonics games: https://kidsenglishphonics.com/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+WhatsApp: +91 95423 44555
+
+Instagram: https://www.instagram.com/kidsenglishphonics/
+
+YouTube: https://www.youtube.com/@kidsenglishphonics
+
+X: https://x.com/kidsenglishphon
